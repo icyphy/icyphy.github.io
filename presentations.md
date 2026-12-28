@@ -20,6 +20,61 @@ show_tile: true
 <hr class="major"/>
 <div class="row">
 	<div class="6u 12u$(small)">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6Z7mT---TGU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<div class="6u$ 12u$(small)">
+		<h3>Is Information Digital? A Defense of Reality</h3>
+		<p>by Edward A. Lee, UC Berkeley, Invited talk, Interdisciplinary Perspectives on Human-Centered Technology, MDU, online, Dec. 1, 2026</p>
+	</div>
+</div>
+
+<hr class="major"/>
+<div class="row">
+	<div class="6u 12u$(small)">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Sgm0UANDf_c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<div class="6u$ 12u$(small)">
+		<h3>Is Information Digital? A Case for Reality</h3>
+		<p>by Edward A. Lee, UC Berkeley, Keynote, AISoLA, Kos, Greece, Oct. 27-31, 2026</p>
+	</div>
+</div>
+
+<hr class="major"/>
+<div class="row">
+	<div class="6u 12u$(small)">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uN62qARrNCU?start=364" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<div class="6u$ 12u$(small)">
+		<h3>Deterministic Concurrency</h3>
+		<p>by Edward A. Lee, UC Berkeley, Keynote, International Conference on Functional Programming (ICFP), Indianapolis, Indiana, USA, Aug. 25, 2026</p>
+	</div>
+</div>
+
+<hr class="major"/>
+<div class="row">
+	<div class="6u 12u$(small)">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CUYlN2IF9AY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<div class="6u$ 12u$(small)">
+		<h3>Why Determinism Matters for Cyber-Physical Systems</h3>
+		<p>by Edward A. Lee, UC Berkeley, Invited talk, DISCOVER-US, online, May 28, 2026</p>
+	</div>
+</div>
+
+<hr class="major"/>
+<div class="row">
+	<div class="6u 12u$(small)">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Q8FKj9CmXT0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<div class="6u$ 12u$(small)">
+		<h3>Will Embodied AI Become Sentient?</h3>
+		<p>by Edward A. Lee, UC Berkeley, Keynote, AISoLA, Rhodes, Greece, Nov. 1, 2025</p>
+	</div>
+</div>
+
+<hr class="major"/>
+<div class="row">
+	<div class="6u 12u$(small)">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/SeRfpLP2VwE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 	</div>
 	<div class="6u$ 12u$(small)">
